@@ -10,13 +10,13 @@ Server implementers can place their .txt files in a folder in this repository.
 
 # File format
 
-Configuration #1
-CID1 (e.g. 0x34348ad834kdfd - please pad zeros as necessary)
-CID2
-CID3
-...
-<blank line>
-Configuration #2
-CID1
-CID2
-CDI3
+Configuration #1<br>
+CID1 (e.g. 0x34348ad834kdfd - please pad zeros as necessary)<br>
+CID2<br>
+CID3<br>
+...<br>
+blank line<br>
+Configuration #2<br>
+CID1<br>
+CID2<br>
+CID3<br>
